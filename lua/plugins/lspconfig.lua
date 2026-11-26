@@ -223,3 +223,8 @@ for key, server in pairs(servers) do
 	vim.lsp.config(key, server)
 	vim.lsp.enable(key)
 end
+
+-- Match Telescope, whose TelescopeBorder links to FloatBorder.
+for _, group in ipairs({ "BlinkCmpMenuBorder", "BlinkCmpDocBorder", "BlinkCmpSignatureHelpBorder" }) do
+	vim.api.nvim_set_hl(0, group, { link = "FloatBorder" })
+end

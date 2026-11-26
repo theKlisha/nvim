@@ -62,6 +62,7 @@ vim.opt.tabstop = 4                             -- insert 2 spaces for a tab
 vim.opt.timeoutlen = 1000                       -- time to wait for a mapped sequence to complete (in milliseconds)
 vim.opt.undofile = true                         -- enable persistent undo
 vim.opt.updatetime = 300                        -- faster completion (4000ms default)
+vim.opt.winborder = "rounded"                   -- border for floating windows (LSP hover, signature help, completion)
 vim.opt.whichwrap:append("<,>,[,],h,l")         -- keys allowed to move to the previous/next line when the beginning/end of line is reached
 vim.opt.wrap = false                            -- display lines as one long line
 vim.opt.writebackup = false                     -- if a file is being edited by another program (or was written to file while editing with another program), it is not allowed to be edited

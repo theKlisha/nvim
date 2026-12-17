@@ -45,6 +45,18 @@ vim.opt.numberwidth = 4                         -- minimal number of columns to 
 vim.opt.pumheight = 10                          -- pop up menu height
 vim.opt.relativenumber = true                   -- set relative line numbers
 vim.opt.ruler = false                           -- hide the line and column number of the cursor position
+
+function _G.StatusColumnNumber()
+	-- Also evaluated for wrapped and virtual rows, which would repeat the number
+	if vim.v.virtnum ~= 0 then
+		return ""
+	end
+	local n = vim.v.relnum == 0 and vim.v.lnum or vim.v.relnum
+	return (tostring(n):reverse():gsub("%d%d%d", "%0 "):reverse():gsub("^ ", ""))
+end
+
+-- The built-in number column can't group digits
+vim.opt.statuscolumn = "%s%=%{v:lua.StatusColumnNumber()} "
 vim.opt.scrolloff = 8                           -- minimal number of screen lines to keep above and below the cursor
 vim.opt.shiftwidth = 4                          -- the number of spaces inserted for each indentation
 vim.opt.shortmess:append("c")                   -- hide all the completion messages, e.g. "-- XXX completion (YYY)", "match 1 of 2", "The only match", "Pattern not found"

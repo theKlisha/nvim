@@ -7,6 +7,7 @@ local function try_require(mod)
 end
 
 try_require("options")
+try_require("bigfile")
 try_require("remaps")
 try_require("plugins.colorscheme")
 try_require("plugins.cursorword")

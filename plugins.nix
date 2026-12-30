@@ -65,14 +65,14 @@ with vimPlugins;
 
   (vimUtils.buildVimPlugin {
     pname = "Agentic";
-    version = "2026-08-23";
+    version = "2026-12-22";
     homepage = "https://github.com/carlos-algms/agentic.nvim";
     doCheck = false; # no tests
     src = fetchFromGitHub {
       owner = "carlos-algms";
       repo = "agentic.nvim";
-      rev = "81628c1dc07edadd1c2c3c27d8dbcb424da1dea0";
-      sha256 = "sha256-gGesKupHCLVTQ27vj2OTllOPNG1hubZdUrYTqpofEVM=";
+      rev = "cbc1fc974aca2891fe3e50c37e0f9458de3bef79";
+      sha256 = "sha256-2FNRVbzJfrnrWTdGyFZ4x4MkDAup7vl+uwWKWkEs9Ts=";
     };
   })
 ]

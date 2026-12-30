@@ -1,7 +1,9 @@
 -- Neo-tree hijacks directory buffers itself by making the directory the tree
--- root, so netrw is disabled and directory buffers are handled below instead.
+-- root, so netrw and the builtin dir listing (Nvim 0.13+) are disabled and
+-- directory buffers are handled below instead.
 vim.g.loaded_netrw = 1
 vim.g.loaded_netrwPlugin = 1
+vim.g.loaded_nvim_dir_plugin = 1
 
 -- Opens the tree rooted at the cwd. The root is passed explicitly every time,
 -- because neo-tree otherwise reopens at whatever root it showed last.
